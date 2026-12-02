@@ -131,6 +131,16 @@ At this point, camera streams should be acitve, but you will not see them in Flu
 
 
 # ======= Phase 3 Add Cameras to Fluidd =======
+
+```
+Alternatively to this method, you can specify the url's dynamically, without fixed ip using address:
+/webcam/?action=stream
+/webcam/?action=snapshot
+
+/webcam2/?action=stream
+/webcam2/?action=snapshot
+```
+
 First, compose the URL for each camera stream. This is where you need the printer IP. 
 
 We MUST use the actual IP of the printer because relative URL addresses (like the default camera URL supplied by Qidi) cannot include a port number. We specify port in our URL's to indicate which camera stream we want.
